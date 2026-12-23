@@ -14,8 +14,8 @@ RUN apk add --no-cache curl build-base make autoconf automake gcc libc-dev linux
 FROM alpine:3.23 AS hapce-builder
 
 ENV HAPROXY_BRANCH=3.0
-ENV HAPROXY_MINOR=3.0.34
-ENV HAPROXY_SHA256=bc361c5a44435b9bf1fbc380303bc1f36a755e8da53492c1058a0b607b0979b6
+ENV HAPROXY_MINOR=3.0.35
+ENV HAPROXY_SHA256=d4e04fdf9a57244d524309857c7a4c0dc39fdc03a81d90135b5e1843e858ce88
 ENV HAPROXY_SRC_URL=https://www.haproxy.org/download
 
 COPY --from=awslc-builder /opt/aws-lc /opt/aws-lc
@@ -47,12 +47,12 @@ LABEL maintainer="Dinko Korunic <dkorunic@haproxy.com>"
 LABEL Name=HAProxy
 LABEL Release="Community Edition"
 LABEL Vendor=HAProxy
-LABEL Version=3.0.34
+LABEL Version=3.0.35
 LABEL RUN="/usr/bin/docker -d IMAGE"
 
 ENV HAPROXY_BRANCH=3.0
-ENV HAPROXY_MINOR=3.0.34
-ENV HAPROXY_SHA256=bc361c5a44435b9bf1fbc380303bc1f36a755e8da53492c1058a0b607b0979b6
+ENV HAPROXY_MINOR=3.0.35
+ENV HAPROXY_SHA256=d4e04fdf9a57244d524309857c7a4c0dc39fdc03a81d90135b5e1843e858ce88
 ENV HAPROXY_SRC_URL=https://www.haproxy.org/download
 
 ENV HAPROXY_UID=haproxy
